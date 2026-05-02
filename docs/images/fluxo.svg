@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 360" width="1100" height="360">
+  <defs>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="g3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#ef4444"/>
+    </linearGradient>
+    <linearGradient id="g4" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a855f7"/><stop offset="100%" stop-color="#ec4899"/>
+    </linearGradient>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 Z" fill="#475569"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="360" fill="#0f172a"/>
+
+  <!-- nodes -->
+  <g font-family="Inter,Arial,sans-serif" font-weight="700" fill="#ffffff">
+    <g>
+      <rect x="30"  y="80" width="200" height="100" rx="14" fill="url(#g1)"/>
+      <text x="130" y="125" text-anchor="middle" font-size="20">1. Captura</text>
+      <text x="130" y="150" text-anchor="middle" font-size="13" opacity="0.85">MediaProjection</text>
+      <text x="130" y="167" text-anchor="middle" font-size="13" opacity="0.85">+ ImageReader</text>
+    </g>
+    <g>
+      <rect x="270" y="80" width="200" height="100" rx="14" fill="url(#g2)"/>
+      <text x="370" y="125" text-anchor="middle" font-size="20">2. OCR</text>
+      <text x="370" y="150" text-anchor="middle" font-size="13" opacity="0.85">ML Kit Latin/JP/CN/KR</text>
+      <text x="370" y="167" text-anchor="middle" font-size="13" opacity="0.85">+ filtros</text>
+    </g>
+    <g>
+      <rect x="510" y="80" width="200" height="100" rx="14" fill="url(#g3)"/>
+      <text x="610" y="125" text-anchor="middle" font-size="20">3. Cluster</text>
+      <text x="610" y="150" text-anchor="middle" font-size="13" opacity="0.85">junta linhas do</text>
+      <text x="610" y="167" text-anchor="middle" font-size="13" opacity="0.85">mesmo balão</text>
+    </g>
+    <g>
+      <rect x="750" y="80" width="200" height="100" rx="14" fill="url(#g4)"/>
+      <text x="850" y="125" text-anchor="middle" font-size="20">4. Tradução</text>
+      <text x="850" y="150" text-anchor="middle" font-size="13" opacity="0.85">ML Kit on-device</text>
+      <text x="850" y="167" text-anchor="middle" font-size="13" opacity="0.85">+ cache LRU</text>
+    </g>
+    <!-- output -->
+    <g>
+      <rect x="390" y="240" width="320" height="80" rx="14" fill="#1e293b" stroke="#334155"/>
+      <text x="550" y="275" text-anchor="middle" font-size="18" fill="#e2e8f0">5. Overlay desenhado por cima</text>
+      <text x="550" y="297" text-anchor="middle" font-size="13" fill="#94a3b8">cor amostrada do balão · texto autoajuste</text>
+    </g>
+  </g>
+
+  <!-- arrows -->
+  <g stroke="#475569" stroke-width="2" fill="none">
+    <line x1="232" y1="130" x2="266" y2="130" marker-end="url(#arrow)"/>
+    <line x1="472" y1="130" x2="506" y2="130" marker-end="url(#arrow)"/>
+    <line x1="712" y1="130" x2="746" y2="130" marker-end="url(#arrow)"/>
+    <path d="M850,182 C850,210 700,210 550,238" marker-end="url(#arrow)"/>
+  </g>
+
+  <!-- skip lane -->
+  <g font-family="Inter,Arial,sans-serif">
+    <rect x="60" y="240" width="280" height="80" rx="14" fill="#0b1220" stroke="#1e40af" stroke-dasharray="6 4"/>
+    <text x="200" y="275" text-anchor="middle" font-size="16" fill="#60a5fa" font-weight="700">fingerprint 4×4</text>
+    <text x="200" y="296" text-anchor="middle" font-size="12" fill="#93c5fd">tela igual? pula tudo, mantém overlay</text>
+  </g>
+  <g stroke="#1e40af" stroke-width="2" fill="none" stroke-dasharray="6 4">
+    <path d="M130,180 L130,238" marker-end="url(#arrow)"/>
+    <path d="M340,275 C440,275 470,275 545,275"/>
+  </g>
+
+  <text x="550" y="40" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="800" fill="#f1f5f9">Pipeline Subtela · da tela do celular ao balão traduzido</text>
+</svg>

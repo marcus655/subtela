@@ -1,0 +1,47 @@
+# ===== Android / Gradle =====
+*.iml
+.gradle/
+local.properties
+.idea/
+.kotlin/
+.tools/
+captures/
+.externalNativeBuild/
+.cxx/
+build/
+app/build/
+app/release/
+app/debug/
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# ===== Firebase / chaves de assinatura =====
+app/google-services.json
+google-services.json
+release-keystore.jks
+*.keystore
+*.jks
+key.properties
+
+# ===== Sistema operacional =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== Logs e diagnostico locais =====
+build_log.txt
+test_log.txt
+_diag*.png
+_ui.xml
+*.log
+
+# ===== Editor / tooling =====
+.vscode/
+.claude/
+*.swp
+
+# ===== APK gerado fica em GitHub Releases, nao no repo =====
+APK/
