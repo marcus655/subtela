@@ -136,7 +136,7 @@ class PlayBillingEntitlementRepository(
 
     private suspend fun queryOwnedPurchases(trackRestore: Boolean = false) {
         if (!billingClient.isReady) return
-        val listener = PurchasesResponseListener { billingResult, purchases ->
+        val listener = PurchasesResponseListener { _, purchases ->
             val owned = purchases.any { purchase ->
                 purchase.products.contains(BuildConfig.PRO_UPGRADE_PRODUCT_ID) &&
                     purchase.purchaseState == Purchase.PurchaseState.PURCHASED

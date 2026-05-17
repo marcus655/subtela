@@ -30,7 +30,7 @@ import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.Card
 import androidx.compose.material3.CardDefaults
-import androidx.compose.material3.Divider
+import androidx.compose.material3.HorizontalDivider
 import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
@@ -362,7 +362,7 @@ private fun PermissionCard(
             buttonLabel = if (overlayGranted) "Liberado" else "Liberar",
             onClick = onRequestOverlayPermission,
         )
-        Divider(modifier = Modifier.padding(vertical = 12.dp))
+        HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
         PermissionRow(
             label = "Notificacoes do servico",
             description = "O Android exige que o servico mostre notificacao enquanto roda.",
@@ -370,7 +370,7 @@ private fun PermissionCard(
             buttonLabel = if (notificationGranted) "Liberado" else "Permitir",
             onClick = onRequestNotificationPermission,
         )
-        Divider(modifier = Modifier.padding(vertical = 12.dp))
+        HorizontalDivider(modifier = Modifier.padding(vertical = 12.dp))
         PermissionRow(
             label = "Bateria sem restricao",
             description = "Sem isso o MIUI/HyperOS mata a bolha em poucos segundos.",

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <clipPath id="screenClip">
+      <rect x="40" y="160" width="1000" height="1560" rx="20"/>
+    </clipPath>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <!-- Header badge -->
+  <rect x="240" y="40" width="600" height="70" rx="35" fill="url(#accent)"/>
+  <text x="540" y="85" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="30" font-weight="700" fill="#ffffff">Traducao em tempo real</text>
+
+  <!-- Phone frame -->
+  <rect x="30" y="150" width="1020" height="1580" rx="40" fill="#1e293b" stroke="#334155" stroke-width="3"/>
+
+  <!-- Status bar -->
+  <rect x="40" y="160" width="1000" height="50" fill="#111827"/>
+  <text x="80" y="193" font-family="Inter,Arial,sans-serif" font-size="24" fill="#9ca3af">22:10</text>
+  <text x="980" y="193" text-anchor="end" font-family="Inter,Arial,sans-serif" font-size="24" fill="#9ca3af">85%</text>
+
+  <!-- Browser bar -->
+  <rect x="40" y="210" width="1000" height="60" fill="#1f2937"/>
+  <rect x="80" y="222" width="700" height="36" rx="18" fill="#111827"/>
+  <text x="120" y="248" font-family="Inter,Arial,sans-serif" font-size="20" fill="#6b7280">asurascans.com/comics/murim...</text>
+
+  <!-- Manga panel area (simulated) -->
+  <rect x="40" y="270" width="1000" height="1450" fill="#e5e7eb"/>
+
+  <!-- Simulated manga art background -->
+  <rect x="40" y="270" width="1000" height="480" fill="#c4b5a3"/>
+  <rect x="40" y="750" width="1000" height="480" fill="#b8cfe0"/>
+  <rect x="40" y="1230" width="1000" height="490" fill="#d4c5b0"/>
+
+  <!-- Character silhouettes -->
+  <ellipse cx="300" cy="500" rx="120" ry="180" fill="#8b7355" opacity="0.5"/>
+  <ellipse cx="750" cy="480" rx="130" ry="200" fill="#6b8fa3" opacity="0.5"/>
+  <ellipse cx="500" cy="1000" rx="140" ry="200" fill="#7ba3b8" opacity="0.5"/>
+
+  <!-- Original speech bubble (partially visible) -->
+  <g opacity="0.3">
+    <path d="M480,320 h400 q20,0 20,20 v100 q0,20 -20,20 H600 l-30,30 v-30 H480 q-20,0 -20,-20 V340 q0,-20 20,-20z" fill="#ffffff"/>
+  </g>
+
+  <!-- TRANSLATED overlay bubble 1 -->
+  <g>
+    <rect x="450" y="310" width="450" height="145" rx="16" fill="#ffffff" opacity="0.95"/>
+    <rect x="445" y="305" width="460" height="155" rx="18" fill="none" stroke="#ffffff" stroke-width="2" opacity="0.3"/>
+    <text x="675" y="365" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#0f172a">Merda e merda. Nao ha</text>
+    <text x="675" y="400" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#0f172a">necessidade de cavar uma</text>
+    <text x="675" y="435" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#0f172a">pilha de merda.</text>
+  </g>
+
+  <!-- TRANSLATED overlay bubble 2 -->
+  <g>
+    <rect x="100" y="800" width="400" height="110" rx="16" fill="#ffffff" opacity="0.95"/>
+    <text x="300" y="850" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#0f172a">Voce pode</text>
+    <text x="300" y="885" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#0f172a">simplesmente dizer.</text>
+  </g>
+
+  <!-- TRANSLATED overlay bubble 3 -->
+  <g>
+    <rect x="300" y="1280" width="500" height="110" rx="16" fill="#ffffff" opacity="0.95"/>
+    <text x="550" y="1330" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#0f172a">Eu sei o que voce</text>
+    <text x="550" y="1365" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="26" font-weight="700" fill="#0f172a">quer dizer com isso.</text>
+  </g>
+
+  <!-- Subtela status pill -->
+  <rect x="50" y="280" width="340" height="55" rx="28" fill="#1e293b" fill-opacity="0.9"/>
+  <text x="70" y="315" font-family="Inter,Arial,sans-serif" font-size="24" fill="#22c55e" font-weight="600">✓ Traducao pronta</text>
+
+  <!-- Subtela floating bubble (blue circle with TR) -->
+  <g>
+    <circle cx="100" cy="520" r="38" fill="#0ea5e9" stroke="#ffffff" stroke-width="3"/>
+    <text x="100" y="530" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" font-weight="800" fill="#ffffff">TR</text>
+  </g>
+
+  <!-- Bottom label -->
+  <rect x="200" y="1780" width="680" height="80" rx="40" fill="#0ea5e9" fill-opacity="0.15"/>
+  <text x="540" y="1830" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#0ea5e9">Subtela traduzindo manhwa</text>
+</svg>

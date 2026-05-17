@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -29,16 +31,20 @@ android {
 
     signingConfigs {
         create("release") {
-            storeFile = file("C:\\Users\\Marcus\\keystores\\subtela-release.jks")
-            storePassword = "Subtela2026!"
-            keyAlias = "subtela"
-            keyPassword = "Subtela2026!"
+            val props = Properties().apply {
+                rootProject.file("local.properties").takeIf { it.exists() }?.inputStream()?.use { load(it) }
+            }
+            storeFile = file(props.getProperty("RELEASE_STORE_FILE", ""))
+            storePassword = props.getProperty("RELEASE_STORE_PASSWORD", "")
+            keyAlias = props.getProperty("RELEASE_KEY_ALIAS", "")
+            keyPassword = props.getProperty("RELEASE_KEY_PASSWORD", "")
         }
     }
 
     buildTypes {
         release {
-            isMinifyEnabled = false
+            isMinifyEnabled = true
+            isShrinkResources = true
             proguardFiles(
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",

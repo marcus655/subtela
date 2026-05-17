@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent1" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/><stop offset="100%" stop-color="#06b6d4"/>
+    </linearGradient>
+    <linearGradient id="accent2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/><stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="accent3" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#f59e0b"/><stop offset="100%" stop-color="#f97316"/>
+    </linearGradient>
+    <linearGradient id="accent4" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/><stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <!-- Title -->
+  <text x="540" y="140" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800" fill="#f1f5f9">4 Modos de Traducao</text>
+  <text x="540" y="195" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" fill="#94a3b8">Escolha o melhor pra cada momento</text>
+
+  <!-- Mode 1: Auto -->
+  <g transform="translate(60, 280)">
+    <rect width="960" height="310" rx="28" fill="#0f172a" stroke="#1e3a5f" stroke-width="2"/>
+    <circle cx="100" cy="155" r="55" fill="url(#accent1)" opacity="0.2"/>
+    <circle cx="100" cy="155" r="40" fill="url(#accent1)"/>
+    <text x="100" y="145" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="36" fill="#ffffff">⚡</text>
+    <text x="100" y="175" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="14" fill="#ffffff" font-weight="700">AUTO</text>
+    <text x="190" y="100" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#f1f5f9">Auto Continuo</text>
+    <text x="190" y="145" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">Re-traduz a cada 800ms enquanto</text>
+    <text x="190" y="178" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">voce le. Perfeito pra scroll infinito.</text>
+    <rect x="190" y="220" width="100" height="36" rx="18" fill="#0ea5e9" opacity="0.2"/>
+    <text x="240" y="244" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#0ea5e9">PRO</text>
+  </g>
+
+  <!-- Mode 2: Manual -->
+  <g transform="translate(60, 630)">
+    <rect width="960" height="310" rx="28" fill="#0f172a" stroke="#2e1f5e" stroke-width="2"/>
+    <circle cx="100" cy="155" r="55" fill="url(#accent2)" opacity="0.2"/>
+    <circle cx="100" cy="155" r="40" fill="url(#accent2)"/>
+    <text x="100" y="150" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="36" fill="#ffffff">👆</text>
+    <text x="100" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#ffffff" font-weight="700">1-TOQUE</text>
+    <text x="190" y="100" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#f1f5f9">Manual 1-Toque</text>
+    <text x="190" y="145" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">Toca a bolha, traduz a tela inteira</text>
+    <text x="190" y="178" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">uma vez. Simples e eficiente.</text>
+    <rect x="190" y="220" width="120" height="36" rx="18" fill="#22c55e" opacity="0.2"/>
+    <text x="250" y="244" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#22c55e">GRATIS</text>
+  </g>
+
+  <!-- Mode 3: Tap -->
+  <g transform="translate(60, 980)">
+    <rect width="960" height="310" rx="28" fill="#0f172a" stroke="#5e3a1f" stroke-width="2"/>
+    <circle cx="100" cy="155" r="55" fill="url(#accent3)" opacity="0.2"/>
+    <circle cx="100" cy="155" r="40" fill="url(#accent3)"/>
+    <text x="100" y="150" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="36" fill="#ffffff">🎯</text>
+    <text x="100" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#ffffff" font-weight="700">TAP</text>
+    <text x="190" y="100" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#f1f5f9">Tap-to-Translate</text>
+    <text x="190" y="145" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">Toca em cima do balao especifico</text>
+    <text x="190" y="178" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">que quer traduzir. Preciso e rapido.</text>
+    <rect x="190" y="220" width="120" height="36" rx="18" fill="#22c55e" opacity="0.2"/>
+    <text x="250" y="244" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#22c55e">GRATIS</text>
+  </g>
+
+  <!-- Mode 4: Area -->
+  <g transform="translate(60, 1330)">
+    <rect width="960" height="310" rx="28" fill="#0f172a" stroke="#1f5e3a" stroke-width="2"/>
+    <circle cx="100" cy="155" r="55" fill="url(#accent4)" opacity="0.2"/>
+    <circle cx="100" cy="155" r="40" fill="url(#accent4)"/>
+    <text x="100" y="150" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="36" fill="#ffffff">🔲</text>
+    <text x="100" y="180" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="12" fill="#ffffff" font-weight="700">AREA</text>
+    <text x="190" y="100" font-family="Inter,Arial,sans-serif" font-size="34" font-weight="700" fill="#f1f5f9">Selecionar Area</text>
+    <text x="190" y="145" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">Desenha um retangulo na regiao</text>
+    <text x="190" y="178" font-family="Inter,Arial,sans-serif" font-size="24" fill="#94a3b8">que quer traduzir. Controle total.</text>
+    <rect x="190" y="220" width="120" height="36" rx="18" fill="#22c55e" opacity="0.2"/>
+    <text x="250" y="244" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" font-weight="700" fill="#22c55e">GRATIS</text>
+  </g>
+
+  <!-- Bottom -->
+  <text x="540" y="1790" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="800" fill="#f1f5f9">Subtela</text>
+  <text x="540" y="1840" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" fill="#64748b">100% offline · zero dados enviados</text>
+</svg>

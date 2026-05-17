@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" width="1024" height="500">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="50%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0ea5e9"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <filter id="glow">
+      <feGaussianBlur stdDeviation="12" result="blur"/>
+      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="shadow">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="0" dy="4"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.4"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1024" height="500" fill="url(#bg)"/>
+
+  <!-- Subtle grid pattern -->
+  <g opacity="0.04" stroke="#ffffff" stroke-width="1">
+    <line x1="0" y1="100" x2="1024" y2="100"/>
+    <line x1="0" y1="200" x2="1024" y2="200"/>
+    <line x1="0" y1="300" x2="1024" y2="300"/>
+    <line x1="0" y1="400" x2="1024" y2="400"/>
+    <line x1="200" y1="0" x2="200" y2="500"/>
+    <line x1="400" y1="0" x2="400" y2="500"/>
+    <line x1="600" y1="0" x2="600" y2="500"/>
+    <line x1="800" y1="0" x2="800" y2="500"/>
+  </g>
+
+  <!-- Decorative glow circles -->
+  <circle cx="160" cy="250" r="180" fill="#0ea5e9" opacity="0.06"/>
+  <circle cx="860" cy="250" r="180" fill="#a855f7" opacity="0.06"/>
+
+  <!-- Left side: Original bubble (EN) -->
+  <g filter="url(#shadow)" transform="translate(60, 100)">
+    <path d="M0,25 Q0,0 25,0 L270,0 Q295,0 295,25 L295,100 Q295,125 270,125 L100,125 L65,155 L75,125 L25,125 Q0,125 0,100 Z"
+          fill="#374151" fill-opacity="0.8" stroke="#4b5563" stroke-width="1"/>
+    <text x="148" y="50" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#9ca3af">ORIGINAL</text>
+    <text x="148" y="85" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#e5e7eb">You can just tell</text>
+    <text x="148" y="112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#e5e7eb">what shit is.</text>
+  </g>
+
+  <!-- Arrow -->
+  <g filter="url(#glow)" transform="translate(400, 200)">
+    <path d="M0,15 L60,15 L60,0 L90,22 L60,44 L60,30 L0,30 Z" fill="url(#accent)" opacity="0.9"/>
+  </g>
+
+  <!-- Right side: Translated bubble (PT-BR) -->
+  <g filter="url(#shadow)" transform="translate(520, 100)">
+    <path d="M0,25 Q0,0 25,0 L415,0 Q440,0 440,25 L440,100 Q440,125 415,125 L100,125 L65,155 L75,125 L25,125 Q0,125 0,100 Z"
+          fill="#ffffff" fill-opacity="0.95"/>
+    <text x="220" y="50" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="18" fill="#0ea5e9" font-weight="600">SUBTELA</text>
+    <text x="220" y="85" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">Voce pode simplesmente</text>
+    <text x="220" y="112" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" fill="#0f172a">dizer que merda e essa.</text>
+  </g>
+
+  <!-- App name -->
+  <text x="512" y="340" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="64" font-weight="800" fill="#f1f5f9" letter-spacing="3">Subtela</text>
+
+  <!-- Tagline -->
+  <text x="512" y="385" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="22" fill="#94a3b8">Traducao de tela em tempo real</text>
+
+  <!-- Feature badges -->
+  <g transform="translate(230, 420)" font-family="Inter,Arial,sans-serif" font-size="14" font-weight="600">
+    <rect x="0" y="0" width="120" height="32" rx="16" fill="#0ea5e9" fill-opacity="0.2" stroke="#0ea5e9" stroke-width="1"/>
+    <text x="60" y="21" text-anchor="middle" fill="#38bdf8">100% Offline</text>
+
+    <rect x="140" y="0" width="120" height="32" rx="16" fill="#a855f7" fill-opacity="0.2" stroke="#a855f7" stroke-width="1"/>
+    <text x="200" y="21" text-anchor="middle" fill="#c084fc">4 Modos</text>
+
+    <rect x="280" y="0" width="160" height="32" rx="16" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e" stroke-width="1"/>
+    <text x="360" y="21" text-anchor="middle" fill="#4ade80">Zero dados enviados</text>
+  </g>
+</svg>

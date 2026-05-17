@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1920" width="1080" height="1920">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1080" height="1920" fill="url(#bg)"/>
+
+  <!-- Big shield icon -->
+  <g transform="translate(540, 350)" text-anchor="middle">
+    <circle r="160" fill="#22c55e" opacity="0.08"/>
+    <circle r="120" fill="#22c55e" opacity="0.12"/>
+    <!-- Shield shape -->
+    <path d="M0,-80 L70,-55 L70,20 C70,60 35,85 0,100 C-35,85 -70,60 -70,20 L-70,-55 Z"
+          fill="url(#shield)" opacity="0.9"/>
+    <!-- Checkmark -->
+    <path d="M-25,5 L-8,22 L30,-15" fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Title -->
+  <text x="540" y="580" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800" fill="#f1f5f9">Sua privacidade</text>
+  <text x="540" y="640" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="52" font-weight="800" fill="#f1f5f9">em primeiro lugar</text>
+
+  <!-- Feature list -->
+  <g font-family="Inter,Arial,sans-serif">
+    <!-- Item 1 -->
+    <g transform="translate(120, 750)">
+      <circle cx="40" cy="40" r="40" fill="#22c55e" opacity="0.15"/>
+      <text x="40" y="52" text-anchor="middle" font-size="32">🔒</text>
+      <text x="110" y="35" font-size="30" font-weight="700" fill="#f1f5f9">100% offline apos download</text>
+      <text x="110" y="72" font-size="22" fill="#94a3b8">OCR e traducao rodam no seu celular</text>
+    </g>
+
+    <!-- Item 2 -->
+    <g transform="translate(120, 900)">
+      <circle cx="40" cy="40" r="40" fill="#22c55e" opacity="0.15"/>
+      <text x="40" y="52" text-anchor="middle" font-size="32">🚫</text>
+      <text x="110" y="35" font-size="30" font-weight="700" fill="#f1f5f9">Zero dados enviados</text>
+      <text x="110" y="72" font-size="22" fill="#94a3b8">Texto da tela nunca sai do dispositivo</text>
+    </g>
+
+    <!-- Item 3 -->
+    <g transform="translate(120, 1050)">
+      <circle cx="40" cy="40" r="40" fill="#22c55e" opacity="0.15"/>
+      <text x="40" y="52" text-anchor="middle" font-size="32">🧠</text>
+      <text x="110" y="35" font-size="30" font-weight="700" fill="#f1f5f9">Google ML Kit on-device</text>
+      <text x="110" y="72" font-size="22" fill="#94a3b8">Motor de traducao do Google, local</text>
+    </g>
+
+    <!-- Item 4 -->
+    <g transform="translate(120, 1200)">
+      <circle cx="40" cy="40" r="40" fill="#22c55e" opacity="0.15"/>
+      <text x="40" y="52" text-anchor="middle" font-size="32">📱</text>
+      <text x="110" y="35" font-size="30" font-weight="700" fill="#f1f5f9">Sem conta ou cadastro</text>
+      <text x="110" y="72" font-size="22" fill="#94a3b8">Instala e usa. Sem login, sem email.</text>
+    </g>
+
+    <!-- Item 5 -->
+    <g transform="translate(120, 1350)">
+      <circle cx="40" cy="40" r="40" fill="#22c55e" opacity="0.15"/>
+      <text x="40" y="52" text-anchor="middle" font-size="32">🌐</text>
+      <text x="110" y="35" font-size="30" font-weight="700" fill="#f1f5f9">4 idiomas suportados</text>
+      <text x="110" y="72" font-size="22" fill="#94a3b8">Ingles, chines, japones e coreano</text>
+    </g>
+  </g>
+
+  <!-- Bottom -->
+  <rect x="240" y="1580" width="600" height="80" rx="40" fill="#22c55e" opacity="0.15"/>
+  <text x="540" y="1630" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="28" font-weight="700" fill="#22c55e">Nenhum servidor. Nenhum rastro.</text>
+
+  <text x="540" y="1790" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="44" font-weight="800" fill="#f1f5f9">Subtela</text>
+  <text x="540" y="1840" text-anchor="middle" font-family="Inter,Arial,sans-serif" font-size="24" fill="#64748b">Traducao de tela em tempo real</text>
+</svg>
