@@ -1,7 +1,7 @@
 <resources>
-    <string name="app_name">TraduTela</string>
+    <string name="app_name">Subtela</string>
     <string name="notification_channel_name">Traducao em tela</string>
     <string name="notification_channel_description">Captura e traduz o conteudo da tela localmente.</string>
-    <string name="notification_title">TraduTela ativo</string>
+    <string name="notification_title">Subtela ativo</string>
     <string name="notification_text">Bolha pronta para traduzir sua tela.</string>
 </resources>

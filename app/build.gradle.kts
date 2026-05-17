@@ -13,7 +13,7 @@ android {
         minSdk = 26
         targetSdk = 35
         versionCode = 1
-        versionName = "0.1.0"
+        versionName = "1.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         vectorDrawables {
@@ -27,6 +27,15 @@ android {
         buildConfigField("long", "PRO_DEFAULT_REFRESH_INTERVAL_MS", "800L")
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = file("C:\\Users\\Marcus\\keystores\\subtela-release.jks")
+            storePassword = "Subtela2026!"
+            keyAlias = "subtela"
+            keyPassword = "Subtela2026!"
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = false
@@ -34,6 +43,7 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro",
             )
+            signingConfig = signingConfigs.getByName("release")
         }
         debug {
             applicationIdSuffix = ".debug"

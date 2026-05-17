@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "TraduTela"
+rootProject.name = "Subtela"
 include(":app")

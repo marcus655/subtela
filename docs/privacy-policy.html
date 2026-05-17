@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Subtela - Politica de Privacidade</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            line-height: 1.7;
+            color: #1e293b;
+            background: #f8fafc;
+            padding: 24px;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        h1 { font-size: 1.8rem; margin-bottom: 8px; color: #0f172a; }
+        h2 { font-size: 1.2rem; margin-top: 28px; margin-bottom: 8px; color: #334155; }
+        p, li { margin-bottom: 10px; font-size: 0.95rem; }
+        ul { padding-left: 24px; }
+        .date { color: #64748b; font-size: 0.85rem; margin-bottom: 24px; }
+        .highlight { background: #dbeafe; padding: 16px; border-radius: 10px; margin: 16px 0; }
+        a { color: #2563eb; }
+    </style>
+</head>
+<body>
+    <h1>Politica de Privacidade - Subtela</h1>
+    <p class="date">Ultima atualizacao: 17 de maio de 2026</p>
+
+    <div class="highlight">
+        <strong>Resumo:</strong> O Subtela processa todo o conteudo da tela <strong>localmente no seu celular</strong>. Nenhum texto, imagem ou captura de tela e enviado para servidores externos.
+    </div>
+
+    <h2>1. Coleta de dados</h2>
+    <p>O Subtela <strong>nao coleta, armazena nem transmite</strong> nenhum dado pessoal. Especificamente:</p>
+    <ul>
+        <li>O texto reconhecido pela captura de tela e processado inteiramente no dispositivo usando o Google ML Kit e <strong>nunca sai do celular</strong>.</li>
+        <li>As traducoes sao feitas localmente pelo motor de traducao do ML Kit, sem conexao a servidores de traducao.</li>
+        <li>Nenhuma captura de tela, screenshot ou imagem e salva, armazenada ou transmitida.</li>
+    </ul>
+
+    <h2>2. Permissoes do app</h2>
+    <p>O Subtela requer as seguintes permissoes, usadas exclusivamente para o funcionamento local:</p>
+    <ul>
+        <li><strong>Captura de tela (MediaProjection):</strong> usada para capturar o conteudo visivel da tela e realizar OCR local. Nenhuma imagem e salva ou enviada.</li>
+        <li><strong>Sobreposicao (SYSTEM_ALERT_WINDOW):</strong> usada para exibir a bolha flutuante e os textos traduzidos sobre outros apps.</li>
+        <li><strong>Notificacoes:</strong> usada para manter a notificacao do servico em primeiro plano (exigencia do Android).</li>
+        <li><strong>Internet:</strong> usada exclusivamente para o download inicial dos modelos de OCR e traducao do ML Kit. Apos o download, o app funciona 100% offline.</li>
+    </ul>
+
+    <h2>3. Analiticos</h2>
+    <p>O app possui uma integracao opcional com o Firebase Analytics. Quando habilitada pelo usuario:</p>
+    <ul>
+        <li>Sao registrados apenas <strong>nomes de eventos anonimos</strong> (ex: "sessao_iniciada", "traducao_concluida").</li>
+        <li><strong>Nenhum texto da tela, conteudo traduzido ou dado pessoal</strong> e incluido nos eventos.</li>
+        <li>O usuario pode desativar a coleta de analiticos a qualquer momento nas configuracoes do app.</li>
+    </ul>
+
+    <h2>4. Compras dentro do app</h2>
+    <p>O Subtela oferece uma compra unica (Subtela Pro) processada inteiramente pelo Google Play Billing. Nao temos acesso a dados de pagamento — todo o processamento e feito pelo Google.</p>
+
+    <h2>5. Compartilhamento com terceiros</h2>
+    <p><strong>Nao compartilhamos nenhum dado com terceiros.</strong> O unico trafego de rede do app e o download dos modelos do ML Kit diretamente dos servidores do Google.</p>
+
+    <h2>6. Seguranca</h2>
+    <p>Todo o processamento acontece no dispositivo do usuario. Nao mantemos servidores, bancos de dados ou infraestrutura em nuvem que armazene dados dos usuarios.</p>
+
+    <h2>7. Criancas</h2>
+    <p>O Subtela nao e direcionado a menores de 18 anos. Nao coletamos intencionalmente dados de criancas.</p>
+
+    <h2>8. Alteracoes nesta politica</h2>
+    <p>Eventuais alteracoes serao publicadas nesta pagina com a data de atualizacao revisada.</p>
+
+    <h2>9. Contato</h2>
+    <p>Duvidas sobre privacidade? Entre em contato:</p>
+    <p><strong>Email:</strong> <a href="mailto:marcus8andrei@gmail.com">marcus8andrei@gmail.com</a></p>
+</body>
+</html>

@@ -288,7 +288,7 @@ private fun HeaderBand(sessionStatus: String, remainingCycles: Int, isPro: Boole
                 Icon(Icons.Outlined.Translate, contentDescription = null, tint = Color.White)
                 Spacer(Modifier.width(10.dp))
                 Text(
-                    text = "TraduTela",
+                    text = "Subtela",
                     style = MaterialTheme.typography.headlineSmall,
                     color = Color.White,
                     fontWeight = FontWeight.SemiBold,

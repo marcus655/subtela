@@ -156,7 +156,7 @@ class MainActivity : ComponentActivity() {
                     )
                     Spacer(Modifier.height(12.dp))
                     Text(
-                        text = "Se voce deixar 'Compartilhar um app', a captura morre assim que voce sai do TraduTela. Esse e o motivo da bolha sumir em segundos.",
+                        text = "Se voce deixar 'Compartilhar um app', a captura morre assim que voce sai do Subtela. Esse e o motivo da bolha sumir em segundos.",
                         style = MaterialTheme.typography.bodySmall,
                         color = MaterialTheme.colorScheme.onSurfaceVariant,
                     )

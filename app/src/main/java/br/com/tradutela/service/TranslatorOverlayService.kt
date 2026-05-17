@@ -118,7 +118,7 @@ class TranslatorOverlayService : Service() {
 
     override fun onDestroy() {
         Log.i(TAG, "onDestroy captureStarted=$captureStarted")
-        showToast("TraduTela: servico encerrado.")
+        showToast("Subtela: servico encerrado.")
         settingsObserverJob?.cancel()
         frameCollectorJob?.cancel()
         continuousStopJob?.cancel()
@@ -210,7 +210,7 @@ class TranslatorOverlayService : Service() {
                         isLoading = false,
                     )
                 }
-                showToast("TraduTela: captura nao pode iniciar (${error.javaClass.simpleName}).")
+                showToast("Subtela: captura nao pode iniciar (${error.javaClass.simpleName}).")
             }
         }
     }
@@ -234,7 +234,7 @@ class TranslatorOverlayService : Service() {
     private fun handleProjectionStoppedBySystem() {
         Log.w(TAG, "MediaProjection stopped by system")
         captureStarted = false
-        showToast("TraduTela: captura parada. Toque na bolha vermelha pra reativar.")
+        showToast("Subtela: captura parada. Toque na bolha vermelha pra reativar.")
         serviceScope.launch {
             container.sessionStatusRepository.update {
                 it.copy(captureActive = false, continuousMode = false, statusMessage = "Sistema parou a captura. Toque na bolha vermelha pra reativar.")
@@ -675,7 +675,7 @@ class TranslatorOverlayService : Service() {
         return NotificationCompat.Builder(this, CHANNEL_ID)
             .setContentTitle(getString(R.string.notification_title))
             .setContentText(getString(R.string.notification_text))
-            .setSmallIcon(android.R.drawable.ic_menu_upload)
+            .setSmallIcon(R.drawable.ic_notification)
             .setOngoing(true)
             .setCategory(NotificationCompat.CATEGORY_SERVICE)
             .setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
